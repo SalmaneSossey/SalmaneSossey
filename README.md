@@ -2,7 +2,7 @@
 
 # Salmane Sossey
 
-**AI Engineering Student @ ENSIAS | LLM & AI Applications**
+**AI Engineering Student at ENSIAS | Applied AI, RAG & Medical NLP**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Salmane_Sossey-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/salmane-sossey-65a09a232/)
 [![Email](https://img.shields.io/badge/Email-sosseysalmane%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:sosseysalmane@gmail.com)
@@ -15,7 +15,7 @@
               o**a                   OS:                     Windows 11, Ubuntu Linux
            h8WW##WW8o                Uptime:                 23 years
           oW##WW###WWM               Host:                   ENSIAS, Mohammed V University in Rabat
-          W#8t1\rzM%WW*              Role:                   AI Engineering Student | LLM & AI Apps
+          W#8t1\rzM%WW*              Role:                   AI Engineering Student | Applied AI
           Wh?ii><~{hW#W              IDE:                    VS Code, Jupyter Notebook
           W\>l!!><+{8##
           ojuc??ubx\h#W              Languages.Programming:  Python, C++, Java, Dart, SQL
@@ -34,7 +34,7 @@
     oBBBBBBi`ah!`nBBBBM8BBBB8B8B
     8BBBBBa`!aj`-BBBBM8BBBB888MMM    - GitHub Stats ---------------------------------------------
     8BBBBBj`)h/`aBBBM8BBBB88MMMMM    Repos:                  15+  | Stars:                  1+
-    8BBBBB}`kh1\8BB88BBBB88MMMMMM    Focus:                  Healthcare AI & NLP, Federated Learning
+    8BBBBB}`kh1\8BB88BBBB88MMMMMM    Focus:                  Medical NLP, RAG, 3D Computer Vision
    o8BBBBB<{ha[BBB88BB888MMMMMMMMo   School:                 ENSIAS (M.Sc. / Diplôme d'Ingénieur)
    BMBB8B8lzhok8B8888888MWMMMMMWWB   ------------------------------------------------------------
 ```
@@ -44,8 +44,14 @@
 ### 🧠 About Me
 
 - 🎓 **AI Engineering Student** at **ENSIAS** (*École Nationale Supérieure d'Informatique et d'Analyse des Systèmes*), Mohammed V University in Rabat, Morocco.
-- 💡 Passionate about **Generative AI & LLMs**, **Medical NLP**, **3D Computer Vision**, and **Autonomous Swarm Robotics**.
-- 🔬 Dedicated to building impactful end-to-end intelligent systems, from research prototypes to production-ready deployments.
+- 💡 I build and evaluate AI prototypes for multilingual NLP, retrieval-augmented generation (RAG), 3D computer vision, and swarm robotics.
+
+---
+
+### Recent Work
+
+- **Darija Health NLP (December 2026).** Expanded triage red-flag coverage in Darija, Arabic, and French. Added a separate RAG feature that answers questions about Moroccan public health services using official sources, with optional generation via Groq and citations to the retrieved passages. [Triage update](https://github.com/SalmaneSossey/darija-health-nlp/pull/4) · [RAG feature](https://github.com/SalmaneSossey/darija-health-nlp/commit/57ff333e3b22c97e9a46d14842afc6f5626a50a3)
+- **Pulsaride V2 (December 2026).** Contributed a dispatch control room that tracks the request queue, available capacity, and each request's progress. Added a triage review workflow and regression tests across Pulsaride and Darija Health NLP using 11 synthetic scenarios. [Merged contribution](https://github.com/ihssan16/pulsaride-medicale-dispatch-engine/pull/4)
 
 ---
 
@@ -90,12 +96,14 @@
 
 | Project | Description | Stack |
 |:---|:---|:---|
-| 🩺 [**darija-health-nlp**](https://github.com/SalmaneSossey/darija-health-nlp) | NLP-based medical triage system for Moroccan patient messages in Darija, Arabic, and French. | `Python` `FastAPI` `Streamlit` `NLP` |
+| 🩺 [**darija-health-nlp**](https://github.com/SalmaneSossey/darija-health-nlp) | Academic prototype for multilingual symptom triage and source-backed guidance on Moroccan public health services. | `Python` `FastAPI` `Streamlit` `RAG` |
+| 🚑 [**Pulsaride Medical Dispatch Engine**](https://github.com/ihssan16/pulsaride-medicale-dispatch-engine/tree/develop) | Collaborative prototype for real-time medical request routing, with a dispatch dashboard, triage integration, and a Python simulator. | `Java` `Spring Boot` `PostgreSQL` `Redis` `Python` |
 | 🔬 [**mlops-teledermatology**](https://github.com/SalmaneSossey/mlops-teledermatology) | AI-assisted teledermatology platform prioritizing suspicious skin lesions from smartphone photos. | `PyTorch` `MLOps` `Medical AI` |
 | 🤖 [**en-swarm-robotics**](https://github.com/SalmaneSossey/en-swarm-robotics) | Decentralized BEECLUST swarm aggregation & bio-inspired control with TurtleBot3. | `ROS 2` `Gazebo` `Python` |
 | 🌐 [**graphcnn-federated-3d**](https://github.com/SalmaneSossey/graphcnn-federated-3d) | 3D point cloud classification using PointGCN, RS-CNN, federated learning & knowledge distillation. | `PyTorch` `Point Clouds` `Federated ML` |
 | 🦾 [**bcr-arm-control-fk-ai**](https://github.com/SalmaneSossey/bcr-arm-control-fk-ai) | Robotic arm forward kinematics and AI-driven control models. | `Python` `Robotics` `Forward Kinematics` |
 | 📱 [**BookForEveryone**](https://github.com/SalmaneSossey/BookForEveryone) | Accessibility-first mobile app enabling people with disabilities to read and learn. | `Flutter` `Dart` `Accessibility` |
+| 🛒 [**Electronics Hot Deals Morocco**](https://github.com/SalmaneSossey/ElectronicsHotDeals) | Electronics deals dashboard with a Gemini prototype that answers product questions using scraped Jumia listings as context. | `Python` `FastAPI` `React` `Gemini` |
 
 ---
 
