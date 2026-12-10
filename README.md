@@ -1,121 +1,33 @@
-<div align="center">
+![Salmane Sossey — AI Engineer working on multilingual NLP, RAG, and ML systems](assets/profile-header.png)
 
-# Salmane Sossey
+I'm **Salmane Sossey**, an **AI engineer** based in Rabat, Morocco. I build language tools for people who switch between Darija, Arabic, and French. My work spans retrieval, model evaluation, and the backend systems that make predictions useful. I measure what changes when a model gets faster and build ways for people to check its answers.
 
-**AI Engineering Student at ENSIAS | Applied AI, RAG & Medical NLP**
+**Get in touch about AI engineering roles** · [Email me](mailto:sosseysalmane@gmail.com) · [LinkedIn](https://www.linkedin.com/in/salmane-sossey-65a09a232/)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Salmane_Sossey-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/salmane-sossey-65a09a232/)
-[![Email](https://img.shields.io/badge/Email-sosseysalmane%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:sosseysalmane@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-SalmaneSossey-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/SalmaneSossey)
+## Selected engineering work
 
-</div>
+### Darija Health NLP · Multilingual retrieval and inference
 
-```text
-                                     salmane@ensias ---------------------------------------------
-              o**a                   OS:                     Windows 11, Ubuntu Linux
-           h8WW##WW8o                Uptime:                 23 years
-          oW##WW###WWM               Host:                   ENSIAS, Mohammed V University in Rabat
-          W#8t1\rzM%WW*              Role:                   AI Engineering Student | Applied AI
-          Wh?ii><~{hW#W              IDE:                    VS Code, Jupyter Notebook
-          W\>l!!><+{8##
-          ojuc??ubx\h#W              Languages.Programming:  Python, C++, Java, Dart, SQL
-           /xc1}fcn|rWa              Languages.Frameworks:   PyTorch, FastAPI, Streamlit, ROS 2, Flutter
-          |~+->_]]__}|\              Languages.Tools:        Docker, Linux / Bash, Git, Gazebo
-          [<+]<?}?~<[{{              Languages.Real:         Arabic, French, English, Darija
-           -[_1|]??]}-
-           [}(|tt\}](                Hobbies.Software:       LLMs & Medical AI, 3D Vision, Swarm Robotics
-            [-(\{{(/|                Hobbies.Sports:         Calisthenics, Running, Football, Basketball
-             [[{{tu/i                Hobbies.Interests:      AI Research, Reading, Traveling
-             1nkXv/!`a
-            [[}\/_``j8B              - Contact --------------------------------------------------
-          oB`}]?```)BBB8B            Email:                  sosseysalmane@gmail.com
-      k*BBB*`1]```<BBBB8888o         LinkedIn:               salmane-sossey-65a09a232
-     BBBBBB/}h*1``aBB8M888888B       GitHub:                 SalmaneSossey
-    oBBBBBBi`ah!`nBBBBM8BBBB8B8B
-    8BBBBBa`!aj`-BBBBM8BBBB888MMM    - GitHub Stats ---------------------------------------------
-    8BBBBBj`)h/`aBBBM8BBBB88MMMMM    Repos:                  15+  | Stars:                  1+
-    8BBBBB}`kh1\8BB88BBBB88MMMMMM    Focus:                  Medical NLP, RAG, 3D Computer Vision
-   o8BBBBB<{ha[BBB88BB888MMMMMMMMo   School:                 ENSIAS (M.Sc. / Diplôme d'Ingénieur)
-   BMBB8B8lzhok8B8888888MWMMMMMWWB   ------------------------------------------------------------
-```
+I built a retrieval-augmented assistant for questions about Moroccan public health services. It cites official sources and abstains when it cannot retrieve a relevant passage. For the project's separate medical specialty classifier, I ported the scikit-learn SVM to Rust. It matched the original predictions on **all 9,965 held-out examples** and ran **51.8× faster** in an isolated, single-input warm inference benchmark. [RAG implementation](https://github.com/SalmaneSossey/darija-health-nlp#public-health-guidance-with-rag) · [Inference benchmarks](https://github.com/SalmaneSossey/darija-health-nlp#agreement-and-determinism)
 
----
+### VeriClaim · Auditable insurance claims
 
-### 🧠 About Me
+For Team Argonath's HackShield prototype, I implemented a local pipeline that extracts evidence from a claim form and repair estimate, links findings to policy clauses, and routes cases for review. The baseline matched the expected coverage decision and review route on **all four public development cases**. Each finding links back to the evidence a reviewer needs to check it. [My merged implementation](https://github.com/SalmaneSossey/HackShield-Graduate-Hackathon-2026-Data-AI-Challenge/pull/2) · [Run the prototype](https://github.com/SalmaneSossey/HackShield-Graduate-Hackathon-2026-Data-AI-Challenge/tree/BRANCH_Argonath)
 
-- 🎓 **AI Engineering Student** at **ENSIAS** (*École Nationale Supérieure d'Informatique et d'Analyse des Systèmes*), Mohammed V University in Rabat, Morocco.
-- 💡 I build and evaluate AI prototypes for multilingual NLP, retrieval-augmented generation (RAG), 3D computer vision, and swarm robotics.
+### Pulsaride · Event-driven medical dispatch
 
----
+I co-developed the dispatch backend and compared four ways to assign requests to available professionals. In a **20-request simulation**, composite scoring and round-robin both served every request. Composite scoring made the first offer in **3.19 seconds on average**, compared with 4.92 seconds for round-robin. I also contributed the dispatch control room and 11 synthetic scenarios that test the integration with Darija Health NLP. [Evaluation report](https://github.com/ihssan16/pulsaride-medicale-dispatch-engine/blob/v1.0.1/docs/EVALUATION_PROTOCOL.md) · [Merged contribution](https://github.com/ihssan16/pulsaride-medicale-dispatch-engine/pull/4)
 
-### Recent Work
+### Teledermatology · Computer vision and MLOps
 
-- **Darija Health NLP (December 2026).** Expanded triage red-flag coverage in Darija, Arabic, and French. Added a separate RAG feature that answers questions about Moroccan public health services using official sources, with optional generation via Groq and citations to the retrieved passages. [Triage update](https://github.com/SalmaneSossey/darija-health-nlp/pull/4) · [RAG feature](https://github.com/SalmaneSossey/darija-health-nlp/commit/57ff333e3b22c97e9a46d14842afc6f5626a50a3)
-- **Pulsaride V2 (December 2026).** Contributed a dispatch control room that tracks the request queue, available capacity, and each request's progress. Added a triage review workflow and regression tests across Pulsaride and Darija Health NLP using 11 synthetic scenarios. [Merged contribution](https://github.com/ihssan16/pulsaride-medicale-dispatch-engine/pull/4)
+I connected a skin-lesion model to an Android prototype and a clinician review interface. I tracked experiments in MLflow and kept each patient's images in a single data split. On the PAD-UFES-20 test set, the selected multimodal model reached **89.0% recall for high-risk cases** and **0.690 macro-F1**. [Model evaluation](https://github.com/SalmaneSossey/mlops-teledermatology/blob/main/reports/final_report_assets.md) · [Demo screenshots](https://github.com/SalmaneSossey/mlops-teledermatology#demo-screenshots)
 
----
+## Tools I use
 
-### 🛠️ Tech Stack & Toolbox
+**Models and retrieval** · Python, PyTorch, scikit-learn, Hugging Face Transformers, TF-IDF, Rust/PyO3
 
-<table>
-  <tr>
-    <td align="left" width="20%"><strong>Languages</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-      <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++"/>
-      <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
-      <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart"/>
-      <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="left"><strong>AI & ML</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
-      <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI"/>
-      <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
-      <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
-      <img src="https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&logo=ros&logoColor=white" alt="ROS 2"/>
-    </td>
-  </tr>
-  <tr>
-    <td align="left"><strong>DevOps & Tools</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker"/>
-      <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
-      <img src="https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white" alt="Ubuntu"/>
-      <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-      <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code"/>
-    </td>
-  </tr>
-</table>
+**APIs and distributed systems** · FastAPI, Java, Spring Boot, Kafka, PostgreSQL, Redis
 
----
+**Evaluation and delivery** · MLflow, DVC, Docker, GitHub Actions
 
-### 🌟 Featured Projects
-
-| Project | Description | Stack |
-|:---|:---|:---|
-| 🩺 [**darija-health-nlp**](https://github.com/SalmaneSossey/darija-health-nlp) | Academic prototype for multilingual symptom triage and source-backed guidance on Moroccan public health services. | `Python` `FastAPI` `Streamlit` `RAG` |
-| 🚑 [**Pulsaride Medical Dispatch Engine**](https://github.com/ihssan16/pulsaride-medicale-dispatch-engine/tree/develop) | Collaborative prototype for real-time medical request routing, with a dispatch dashboard, triage integration, and a Python simulator. | `Java` `Spring Boot` `PostgreSQL` `Redis` `Python` |
-| 🔬 [**mlops-teledermatology**](https://github.com/SalmaneSossey/mlops-teledermatology) | AI-assisted teledermatology platform prioritizing suspicious skin lesions from smartphone photos. | `PyTorch` `MLOps` `Medical AI` |
-| 🤖 [**en-swarm-robotics**](https://github.com/SalmaneSossey/en-swarm-robotics) | Decentralized BEECLUST swarm aggregation & bio-inspired control with TurtleBot3. | `ROS 2` `Gazebo` `Python` |
-| 🌐 [**graphcnn-federated-3d**](https://github.com/SalmaneSossey/graphcnn-federated-3d) | 3D point cloud classification using PointGCN, RS-CNN, federated learning & knowledge distillation. | `PyTorch` `Point Clouds` `Federated ML` |
-| 🦾 [**bcr-arm-control-fk-ai**](https://github.com/SalmaneSossey/bcr-arm-control-fk-ai) | Robotic arm forward kinematics and AI-driven control models. | `Python` `Robotics` `Forward Kinematics` |
-| 📱 [**BookForEveryone**](https://github.com/SalmaneSossey/BookForEveryone) | Accessibility-first mobile app enabling people with disabilities to read and learn. | `Flutter` `Dart` `Accessibility` |
-| 🛒 [**Electronics Hot Deals Morocco**](https://github.com/SalmaneSossey/ElectronicsHotDeals) | Electronics deals dashboard with a Gemini prototype that answers product questions using scraped Jumia listings as context. | `Python` `FastAPI` `React` `Gemini` |
-
----
-
-### 📈 GitHub Analytics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SalmaneSossey&show_icons=true&theme=github_dark&hide_border=true&count_private=true" alt="Salmane's Stats" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SalmaneSossey&layout=compact&theme=github_dark&hide_border=true" alt="Top Languages" width="45%" />
-</p>
-
----
-
-<div align="center">
-  <sub>Engineered with care by Salmane Sossey • © 2026</sub>
-</div>
+I also built **TechAware**, which selects arXiv papers, summarizes them with BART, and delivers a daily digest over Telegram. [Explore TechAware](https://github.com/SalmaneSossey/TechAware)
