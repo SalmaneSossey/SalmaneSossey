@@ -1,6 +1,6 @@
 ![Salmane Sossey — AI Engineer building end-to-end AI systems, from data pipelines to model training and deployment](assets/profile-header.png)
 
-I'm **Salmane Sossey**, an **AI engineer** based in Rabat, Morocco. I build intelligent systems end to end, starting with the data pipelines behind each model. I turn raw data into clean, validated, versioned datasets, train and evaluate models on them, and deploy those models through APIs. My work spans natural language processing, computer vision, and decision support.
+I'm **Salmane Sossey**, an **AI engineer** based in Casablanca, Morocco. I build intelligent systems end to end, starting with the data pipelines behind each model. I turn raw data into clean, validated, versioned datasets, train and evaluate models on them, and deploy those models through APIs. My work spans natural language processing, computer vision, and decision support.
 
 **Get in touch about AI engineering roles** · [Email me](mailto:sosseysalmane@gmail.com) · [LinkedIn](https://www.linkedin.com/in/salmane-sossey-65a09a232/)
 
